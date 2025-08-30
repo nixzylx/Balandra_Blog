@@ -1,0 +1,159 @@
+/* Global Styles */ body { font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; background-color: #F2E9D8; text-align: center; margin: 0; padding: 30px; color: #4968A6; } /* Headings */ h1, h2 { color: #4968A6; margin-bottom: 15px; font-weight: 700; }
+
+/* 📦 Blog Container (Grid Layout) */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+/* 📝 Blog Post Card (Smaller) */
+.post {
+    background: #fff;
+    border-radius: 10px;
+    padding: 8px; /* smaller padding */
+    box-shadow: 0 2px 6px rgba(73, 104, 166, 0.1);
+    border: 1px solid #eee;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: center;
+    max-width: 220px; /* smaller card width */
+    margin: auto;
+}
+
+.post:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(73, 104, 166, 0.18);
+}
+
+.post h2 {
+    margin: 5px 0;
+    color: #4968A6;
+    font-size: 0.9rem; /* smaller heading */
+}
+
+.post small {
+    display: block;
+    margin-bottom: 5px;
+    color: #999;
+    font-size: 0.65rem; /* smaller date text */
+    font-style: italic;
+}
+
+/* 📸 Post Image (Smaller) */
+.post img {
+    width: 70%; /* smaller image */
+    display: block;
+    margin: 8px auto;
+    border-radius: 8px;
+    border: 1px solid #F2C36B;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+/* 📖 Post Text */
+.post p {
+    font-size: 0.75rem; /* smaller text */
+    margin-bottom: 6px;
+    color: #555;
+}
+/* 📂 Posts Grid Layout */
+.posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); 
+    gap: 15px; /* space between cards */
+    justify-items: center; /* center cards */
+    margin-top: 20px;
+    padding: 10px;
+}
+
+/* 🎀 Buttons */
+.btn {
+    display: inline-block;
+    padding: 6px 14px;
+    background: #3FBFBF;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: 0.3s ease;
+    font-size: 0.8rem;
+}
+
+.btn:hover {
+    background: #4968A6;
+}
+
+/* 🖊️ Forms */
+form {
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 3px 8px rgba(73, 104, 166, 0.1);
+}
+
+form h2 {
+    margin-top: 0;
+    color: #F288A4;
+    text-align: center;
+    font-size: 1rem;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 6px 0;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background: #FAF7F2;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Buttons */ .btn { 
+    display: inline-block; 
+    padding: 10px 20px; 
+    margin: 8px; 
+    background: #3FBFBF; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 8px; 
+    font-weight: 600; 
+    transition: 0.3s ease; } 
+    
+.btn:hover { 
+    background: #4968A6; 
+
+} /* Posts Container */ 
+
+.posts { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+    gap: 20px; 
+    margin-top: 30px; 
+    padding: 0 10px; 
+
+} /* Single Post Card */ 
+.post { 
+    background: rgb(188, 236, 173); 
+    border: none; 
+    padding: 50px; 
+    border-radius: 15px; 
+    box-shadow: 0 4px 10px rgba(73, 104, 166, 0.15); 
+    text-align: left; 
+    transition: transform 0.2s ease, box-shadow 0.2s ease; 
+}
+
+/* 🌙 Footer */
+footer {
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+    background: #4968A6;
+    color: white;
+    font-size: 0.7rem;
+    letter-spacing: 0.5px;
+}
